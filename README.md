@@ -1,36 +1,133 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ResumeIQ 🚀
 
-## Getting Started
+### AI-Powered Resume & Job Match Analyzer
 
-First, run the development server:
+ResumeIQ is an AI-powered web application that analyzes a resume against a specific job description and provides actionable insights to help candidates improve their chances of getting shortlisted.
+
+## ✨ Features
+
+* 📊 **ATS Score** — Evaluate how ATS-friendly your resume is.
+* 🎯 **Job Match Score** — See how closely your resume matches the target job.
+* 💪 **Strength Analysis** — Identify your strongest qualifications.
+* ⚠️ **Missing Skills** — Discover skills required by the job that are missing from your resume.
+* 🔑 **Keyword Recommendations** — Find important keywords to improve your resume.
+* 🚀 **AI Improvements** — Get personalized suggestions for improving your resume.
+* ⚡ **Real-Time AI Analysis** — Generate results using Google's Gemini API.
+* 📱 **Responsive UI** — Works across desktop and mobile screens.
+
+## 🛠️ Tech Stack
+
+* **Next.js**
+* **TypeScript**
+* **Tailwind CSS**
+* **React**
+* **Google Gemini API**
+* **Next.js API Routes**
+
+## 🧠 How It Works
+
+```text
+Resume
+   +
+Job Description
+   ↓
+ResumeIQ API
+   ↓
+Google Gemini AI
+   ↓
+Resume Analysis
+   ↓
+ATS Score + Job Match + Skills + Keywords + Improvements
+```
+
+## 🚀 Getting Started
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/AlishS258/resumeiq.git
+cd resumeiq
+```
+
+### 2. Install dependencies
+
+```bash
+npm install
+```
+
+### 3. Add your Gemini API key
+
+Create a `.env.local` file in the project root:
+
+```env
+GEMINI_API_KEY=your_gemini_api_key
+```
+
+Never commit your `.env.local` file or expose your API key publicly.
+
+### 4. Run the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📁 Project Structure
 
-## Learn More
+```text
+resumeiq/
+├── src/
+│   └── app/
+│       ├── api/
+│       │   └── analyze/
+│       │       └── route.ts
+│       ├── page.tsx
+│       └── layout.tsx
+├── public/
+├── .env.local
+├── package.json
+└── README.md
+```
 
-To learn more about Next.js, take a look at the following resources:
+## 🔐 Environment Variables
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+| Variable         | Description           |
+| ---------------- | --------------------- |
+| `GEMINI_API_KEY` | Google Gemini API key |
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🎯 Use Case
 
-## Deploy on Vercel
+ResumeIQ is designed for:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+* Job seekers
+* Students and graduates
+* Developers
+* Freelancers
+* Career changers
+* Anyone preparing for a job application
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🔮 Future Improvements
+
+* 📄 PDF/DOCX resume upload
+* 📥 Downloadable resume analysis reports
+* ✍️ AI-powered resume rewriting
+* 💼 LinkedIn profile analysis
+* 📈 Resume version tracking
+* 🤖 Agentic job application assistant
+* 🔎 Job-board integration
+* 📊 Personal career dashboard
+
+## 👩‍💻 Author
+
+**Alishba Azhar**
+
+Built as part of an ongoing journey into **AI Development and Agentic AI**.
+
+---
+
+⭐ If you find ResumeIQ useful, consider giving the repository a star!
